@@ -1,0 +1,7 @@
+
+/build/
+/.idea/
+/.packages
+/.dart_tool/
+/.flutter-*.png
+pubspec.lock
